@@ -12,7 +12,7 @@ countAdjMines - returns how many mines are adjecent to specified mines, accepts 
 > returns int
 
 isMine- checks if a given square is a mines; accepts int x, int y
-> retunrs boolean, half of this was written by chat gpt so it may be bugged but i think its good
+> returns boolean, half of this was written by chat gpt so it may be bugged but i think its good
 
 isVictory - no args, is the grid in the victory state
 > returns boolean
